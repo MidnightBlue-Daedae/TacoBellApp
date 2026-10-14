@@ -1,0 +1,340 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#5C096D"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    >
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="MENU"
+        android:textSize="80dp"
+        android:textStyle="bold"
+        android:textColor="@color/white"
+        android:layout_gravity="center"/>
+
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="10dp"
+        android:layout_gravity="center">
+
+        <TextView
+            android:id="@+id/foodItem1A"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Cheesy Gordita Crunch – $5.99"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:textSize="40dp"
+            android:layout_marginLeft="15dp"
+            android:visibility="visible"
+            />
+        <TextView
+            android:id="@+id/drinkItem1A"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Mountain Dew Baja Blast® – $3.19"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:textSize="40dp"
+            android:layout_marginLeft="15dp"
+            android:visibility="gone"
+            />
+        <Button
+            android:id="@+id/foodItem1B"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="150dp"
+            android:text="Add To Cart"
+            android:textSize="40dp"
+            android:backgroundTint="@color/black"
+            android:visibility="visible"/>
+        <Button
+            android:id="@+id/drinkItem1B"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="150dp"
+            android:text="Add To Cart"
+            android:textSize="40dp"
+            android:backgroundTint="@color/black"
+            android:visibility="gone"/>
+
+
+
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="10dp"
+        android:layout_gravity="center">
+
+        <TextView
+            android:id="@+id/foodItem2A"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Crunchwrap Supreme® – $6.49"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:textSize="40dp"
+            android:layout_marginLeft="15dp"
+            android:visibility="visible"
+            />
+        <TextView
+            android:id="@+id/drinkItem2A"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Mountain Dew Baja Blast® Freeze – $3.99"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:textSize="40dp"
+            android:layout_marginLeft="15dp"
+            android:visibility="gone"/>
+        <Button
+            android:id="@+id/foodItem2B"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="150dp"
+            android:text="Add To Cart"
+            android:textSize="40dp"
+            android:backgroundTint="@color/black"
+            android:visibility="visible"/>
+        <Button
+            android:id="@+id/drinkItem2B"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="150dp"
+            android:text="Add To Cart"
+            android:textSize="40dp"
+            android:backgroundTint="@color/black"
+            android:visibility="gone"/>
+
+
+
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="10dp"
+        android:layout_gravity="center">
+
+        <TextView
+            android:id="@+id/foodItem3A"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Chicken Quesadilla – $6.49"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:textSize="40dp"
+            android:layout_marginLeft="15dp"
+            android:visibility="visible"
+            />
+        <TextView
+            android:id="@+id/drinkItem3A"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Strawberry Passionfruit Agua Refresca – $3.99"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:textSize="40dp"
+            android:layout_marginLeft="15dp"
+            android:visibility="gone"/>
+
+        <Button
+            android:id="@+id/foodItem3B"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="150dp"
+            android:text="Add To Cart"
+            android:textSize="40dp"
+            android:backgroundTint="@color/black"
+            android:visibility="visible"/>
+        <Button
+            android:id="@+id/drinkItem3B"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="150dp"
+            android:text="Add To Cart"
+            android:textSize="40dp"
+            android:backgroundTint="@color/black"
+            android:visibility="gone"/>
+
+
+
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="10dp"
+        android:layout_gravity="center">
+
+        <TextView
+            android:id="@+id/foodItem4A"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Beefy 5‑Layer Burrito – $4.99"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:textSize="40dp"
+            android:layout_marginLeft="15dp"
+            android:visibility="visible"
+            />
+        <TextView
+            android:id="@+id/drinkItem4A"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Baja Blast Dirty Soda – $3.19"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:textSize="40dp"
+            android:layout_marginLeft="15dp"
+            android:visibility="gone"/>
+
+        <Button
+            android:id="@+id/foodItem4B"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="150dp"
+            android:text="Add To Cart"
+            android:textSize="40dp"
+            android:backgroundTint="@color/black"
+            android:visibility="visible"/>
+        <Button
+            android:id="@+id/drinkItem4B"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="150dp"
+            android:text="Add To Cart"
+            android:textSize="40dp"
+            android:backgroundTint="@color/black"
+            android:visibility="gone"/>
+
+
+
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="10dp"
+        android:layout_gravity="center">
+
+        <TextView
+            android:id="@+id/foodItem5A"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Chalupa Supreme – $5.39"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:textSize="40dp"
+            android:layout_marginLeft="15dp"
+            android:visibility="visible"
+            />
+        <TextView
+            android:id="@+id/drinkItem5A"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Vanilla Cream Cold Brew – $4.99"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:textSize="40dp"
+            android:layout_marginLeft="15dp"
+            android:visibility="gone"/>
+
+        <Button
+            android:id="@+id/foodItem5B"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="150dp"
+            android:text="Add To Cart"
+            android:textSize="50dp"
+            android:backgroundTint="@color/black"
+            android:visibility="visible"/>
+        <Button
+            android:id="@+id/drinkItem5B"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="150dp"
+            android:text="Add To Cart"
+            android:textSize="40dp"
+            android:backgroundTint="@color/black"
+            android:visibility="gone"/>
+
+
+
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="20dp"
+        android:layout_gravity="center">
+    <EditText
+        android:id="@+id/drink"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="40dp"
+        android:hint="Would you like a drink?"
+        android:textStyle="bold"
+        android:textColorHint="@color/white"
+        android:layout_gravity="center"/>
+        <Button
+            android:id="@+id/submit"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="40dp"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:text="Submit"
+            android:backgroundTint="@color/black"/>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="10dp"
+        android:layout_gravity="center">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:text="Cart items: "
+            android:textSize="60dp"/>
+        <TextView
+            android:id="@+id/numCart"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:textSize="60dp"/>
+        <Button
+            android:id="@+id/goToCart"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="50dp"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:text="Go to cart"
+            android:layout_marginLeft="150dp"
+            android:backgroundTint="@color/black"/>
+
+
+
+    </LinearLayout>
+
+
+
+
+</LinearLayout>

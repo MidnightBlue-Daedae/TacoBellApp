@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#5C096D"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Welcome to Taco Bell"
+        android:textColor="@color/white"
+        android:layout_gravity="center_horizontal"
+        android:textStyle="bold"
+        android:textSize="100dp"
+
+         />
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="60dp">
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:contentDescription="Description of image"
+                    android:src="@drawable/img"
+                    android:layout_marginLeft="40dp"
+                    />
+            <Space
+                android:layout_width="30dp"
+                android:layout_height="30dp"/>
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@color/white">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Address: 4700 Boston Street, Baltimore, MD 21224 "
+                android:textSize="45dp"
+                android:textStyle="bold"
+                android:textColor="#7C1F90"
+
+                />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textStyle="bold"
+                    android:textColor="#7C1F90"
+                    android:textSize="45dp"
+                    android:text="Phone Number: (410) 631-2878"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Drive-Thru Hours:"
+                    android:textSize="45dp"
+                    android:textStyle="bold"
+                    android:textColor="#7C1F90"
+                    />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="#7C1F90"
+                    android:textStyle="bold"
+                    android:textSize="45dp"
+                    android:text="     Sunday – Thursday: 9:00 AM – 3:00 AM"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="#7C1F90"
+                    android:textStyle="bold"
+                    android:textSize="45dp"
+                    android:text="     Friday – Saturday: 9:00 AM – 4:00 AM"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="30dp"
+        android:layout_gravity="center">
+
+        <Button
+            android:id="@+id/menu"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Menu"
+            android:textColor="@color/white"
+            android:backgroundTint="#DC0F62"
+            android:textStyle="bold"
+            android:textSize="80dp"
+            />
+    </LinearLayout>
+
+</LinearLayout>
+
+
+
