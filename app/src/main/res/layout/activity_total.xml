@@ -1,422 +1,239 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout
-    xmlns:android="http://schemas.android.com/apk/res/android"
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#5C096D"
-    android:orientation="vertical">
+    android:background="@drawable/img_1"
+    android:fillViewport="true">
 
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Cart"
-        android:textColor="@color/white"
-        android:textStyle="bold"
-        android:textSize="80dp"
-        android:layout_gravity="center"/>
     <LinearLayout
-        android:layout_width="wrap_content"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:orientation="horizontal"
-        android:layout_gravity="center"
-        android:layout_marginTop="20dp">
-<LinearLayout
-    android:layout_width="wrap_content"
-    android:layout_height="wrap_content"
-    android:orientation="vertical">
-    <LinearLayout
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:orientation="horizontal"
-        android:layout_marginTop="10dp"
-        android:layout_gravity="center">
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:padding="28dp">
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:textSize="30dp"
-            android:textStyle="bold"
-            android:textColor="@color/white"
-            android:text="Item: Cheesy Gordita Crunch"/>
-        <TextView
-            android:layout_width="wrap_content"
+            android:text="Cart"
+            android:textColor="@color/black"
+            android:textSize="48sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="750dp"
             android:layout_height="wrap_content"
-            android:text="QTY: "
-            android:textColor="@color/white"
-            android:textStyle="bold"
-            android:textSize="30dp"
-            android:layout_marginLeft="40dp"/>
-        <TextView
-            android:id="@+id/foodAmount1"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="0"
-            android:textColor="@color/white"
-            android:textStyle="bold"
-            android:textSize="30dp"/>
+            android:layout_marginTop="24dp"
+            android:orientation="vertical">
 
+            <!-- ROW 1 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:orientation="horizontal">
 
-    </LinearLayout>
-    <LinearLayout
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:orientation="horizontal"
-        android:layout_marginTop="10dp"
-        android:layout_gravity="center">
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Item: Cheesy Gordita Crunch"
+                    android:textColor="@color/black"
+                    android:textSize="26sp"
+                    android:textStyle="bold" />
 
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:textSize="30dp"
-            android:textStyle="bold"
-            android:textColor="@color/white"
-            android:text="Item: Crunchwrap Supreme®"/>
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="QTY: "
-            android:textColor="@color/white"
-            android:textStyle="bold"
-            android:textSize="30dp"
-            android:layout_marginLeft="40dp"/>
-        <TextView
-            android:id="@+id/foodAmount2"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="0"
-            android:textColor="@color/white"
-            android:textStyle="bold"
-            android:textSize="30dp"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="24dp"
+                    android:text="QTY: "
+                    android:textColor="@color/black"
+                    android:textSize="26sp"
+                    android:textStyle="bold" />
 
-    </LinearLayout>
-    <LinearLayout
-    android:layout_width="wrap_content"
-    android:layout_height="wrap_content"
-    android:orientation="horizontal"
-    android:layout_marginTop="10dp"
-    android:layout_gravity="center">
+                <TextView
+                    android:id="@+id/Amount1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="0"
+                    android:textColor="@color/black"
+                    android:textSize="26sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
 
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:textSize="30dp"
-        android:textStyle="bold"
-        android:textColor="@color/white"
-        android:text="Item: Chicken Quesadilla"/>
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="QTY: "
-        android:textColor="@color/white"
-        android:textStyle="bold"
-        android:textSize="30dp"
-        android:layout_marginLeft="40dp"/>
-    <TextView
-        android:id="@+id/foodAmount3"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="0"
-        android:textColor="@color/white"
-        android:textStyle="bold"
-        android:textSize="30dp"/>
+            <!-- ROW 2 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:orientation="horizontal">
 
-</LinearLayout>
-    <LinearLayout
-    android:layout_width="wrap_content"
-    android:layout_height="wrap_content"
-    android:orientation="horizontal"
-    android:layout_marginTop="10dp"
-    android:layout_gravity="center">
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Item: Mountain Dew Baja Blast®"
+                    android:textColor="@color/black"
+                    android:textSize="26sp"
+                    android:textStyle="bold" />
 
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:textSize="30dp"
-        android:textStyle="bold"
-        android:textColor="@color/white"
-        android:text="Item: Beefy 5‑Layer Burrito"/>
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="QTY: "
-        android:textColor="@color/white"
-        android:textStyle="bold"
-        android:textSize="30dp"
-        android:layout_marginLeft="40dp"/>
-    <TextView
-        android:id="@+id/foodAmount4"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="0"
-        android:textColor="@color/white"
-        android:textStyle="bold"
-        android:textSize="30dp"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="24dp"
+                    android:text="QTY: "
+                    android:textColor="@color/black"
+                    android:textSize="26sp"
+                    android:textStyle="bold" />
 
-</LinearLayout>
-    <LinearLayout
-    android:layout_width="wrap_content"
-    android:layout_height="wrap_content"
-    android:orientation="horizontal"
-    android:layout_marginTop="10dp"
-    android:layout_gravity="center">
+                <TextView
+                    android:id="@+id/Amount2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="0"
+                    android:textColor="@color/black"
+                    android:textSize="26sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
 
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:textSize="30dp"
-        android:textStyle="bold"
-        android:textColor="@color/white"
-        android:text="Item: Chalupa Supreme"/>
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="QTY: "
-        android:textColor="@color/white"
-        android:textStyle="bold"
-        android:textSize="30dp"
-        android:layout_marginLeft="40dp"/>
-    <TextView
-        android:id="@+id/foodAmount5"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="0"
-        android:textColor="@color/white"
-        android:textStyle="bold"
-        android:textSize="30dp"/>
+            <!-- ROW 3 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:orientation="horizontal">
 
-</LinearLayout>
-</LinearLayout>
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Item: Crunchwrap Supreme®"
+                    android:textColor="@color/black"
+                    android:textSize="26sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="24dp"
+                    android:text="QTY: "
+                    android:textColor="@color/black"
+                    android:textSize="26sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/Amount3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="0"
+                    android:textColor="@color/black"
+                    android:textSize="26sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <EditText
+                android:id="@+id/orderName"
+                android:layout_width="450dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="28dp"
+                android:gravity="center"
+                android:hint="Name for order"
+                android:inputType="textPersonName"
+                android:textColor="@color/black"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- ACTION BUTTONS -->
         <LinearLayout
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:orientation="vertical"
-            android:layout_marginLeft="30dp">
-            <LinearLayout
+            android:layout_gravity="center"
+            android:layout_marginTop="28dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/backToMenu"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:orientation="horizontal"
-                android:layout_marginTop="10dp"
-                android:layout_gravity="center">
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:textSize="30dp"
-                    android:textStyle="bold"
-                    android:textColor="@color/white"
-                    android:text="Item: Mountain Dew Baja Blast®"/>
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="QTY: "
-                    android:textColor="@color/white"
-                    android:textStyle="bold"
-                    android:textSize="30dp"
-                    android:layout_marginLeft="40dp"/>
-                <TextView
-                    android:id="@+id/drinkAmount1"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="0"
-                    android:textColor="@color/white"
-                    android:textStyle="bold"
-                    android:textSize="30dp"/>
-
-
-            </LinearLayout>
-            <LinearLayout
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:orientation="horizontal"
-                android:layout_marginTop="10dp"
-                android:layout_gravity="center">
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:textSize="30dp"
-                    android:textStyle="bold"
-                    android:textColor="@color/white"
-                    android:text="Item: Mountain Dew Baja Blast® Freeze"/>
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="QTY: "
-                    android:textColor="@color/white"
-                    android:textStyle="bold"
-                    android:textSize="30dp"
-                    android:layout_marginLeft="40dp"/>
-                <TextView
-                    android:id="@+id/drinkAmount2"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="0"
-                    android:textColor="@color/white"
-                    android:textStyle="bold"
-                    android:textSize="30dp"/>
-
-            </LinearLayout><LinearLayout
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:orientation="horizontal"
-            android:layout_marginTop="10dp"
-            android:layout_gravity="center">
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:textSize="30dp"
-                android:textStyle="bold"
+                android:layout_marginEnd="20dp"
+                android:backgroundTint="@color/black"
+                android:paddingHorizontal="24dp"
+                android:paddingVertical="10dp"
+                android:text="Back to Menu"
                 android:textColor="@color/white"
-                android:text="Item: Strawberry Passionfruit Agua Refresc"/>
-            <TextView
+                android:textSize="22sp"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/clearCart"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="QTY: "
+                android:layout_marginEnd="20dp"
+                android:backgroundTint="@color/black"
+                android:paddingHorizontal="24dp"
+                android:paddingVertical="10dp"
+                android:text="Clear Cart"
                 android:textColor="@color/white"
-                android:textStyle="bold"
-                android:textSize="30dp"
-                android:layout_marginLeft="40dp"/>
-            <TextView
-                android:id="@+id/drinkAmount3"
+                android:textSize="22sp"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/totalCost"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="0"
+                android:backgroundTint="@color/black"
+                android:paddingHorizontal="24dp"
+                android:paddingVertical="10dp"
+                android:text="Show total cost (with tax)"
                 android:textColor="@color/white"
-                android:textStyle="bold"
-                android:textSize="30dp"/>
-
-        </LinearLayout>
-            <LinearLayout
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:orientation="horizontal"
-                android:layout_marginTop="10dp"
-                android:layout_gravity="center">
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:textSize="30dp"
-                    android:textStyle="bold"
-                    android:textColor="@color/white"
-                    android:text="Item: Baja Blast Dirty Soda"/>
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="QTY: "
-                    android:textColor="@color/white"
-                    android:textStyle="bold"
-                    android:textSize="30dp"
-                    android:layout_marginLeft="40dp"/>
-                <TextView
-                    android:id="@+id/drinkAmount4"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="0"
-                    android:textColor="@color/white"
-                    android:textStyle="bold"
-                    android:textSize="30dp"/>
-
-            </LinearLayout>
-            <LinearLayout
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:orientation="horizontal"
-                android:layout_marginTop="10dp"
-                android:layout_gravity="center">
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:textSize="30dp"
-                    android:textStyle="bold"
-                    android:textColor="@color/white"
-                    android:text="Item: Vanilla Cream Cold Brew"/>
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="QTY: "
-                    android:textColor="@color/white"
-                    android:textStyle="bold"
-                    android:textSize="30dp"
-                    android:layout_marginLeft="40dp"/>
-                <TextView
-                    android:id="@+id/drinkAmount5"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="0"
-                    android:textColor="@color/white"
-                    android:textStyle="bold"
-                    android:textSize="30dp"/>
-
-            </LinearLayout>
+                android:textSize="22sp"
+                android:textStyle="bold" />
         </LinearLayout>
 
-    </LinearLayout>
-    <LinearLayout
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:orientation="horizontal"
-        android:layout_marginTop="50dp"
-        android:layout_gravity="center">
-    <Button
-        android:id="@+id/backToMenu"
-        android:layout_weight="1"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:textSize="50dp"
-        android:textStyle="bold"
-        android:textColor="@color/white"
-        android:text="Back to Menu"
-        android:layout_marginRight="20dp"
-        />
-        <Button
-            android:id="@+id/clearCart"
-            android:layout_weight="1"
+        <!-- TOTAL COST DISPLAY -->
+        <LinearLayout
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Clear Cart"
-            android:textColor="@color/white"
-            android:textStyle="bold"
-            android:textSize="60dp"
-            android:layout_marginRight="20dp"
-            />
-        <Button
-            android:id="@+id/totalCost"
-            android:layout_weight="1"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:textSize="50dp"
-            android:textStyle="bold"
-            android:textColor="@color/white"
-            android:text="Show total cost"/>
-    </LinearLayout>
-    <LinearLayout
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:orientation="horizontal"
-        android:layout_marginTop="30dp"
-        android:layout_gravity="center">
+            android:layout_gravity="center"
+            android:layout_marginTop="24dp"
+            android:orientation="horizontal">
+
             <TextView
                 android:id="@+id/totalWords"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:textColor="@color/white"
-                android:textStyle="bold"
-                android:textSize="70dp"
                 android:text="Total Cost: "
-                android:visibility="gone"/>
+                android:textColor="@color/black"
+                android:textSize="36sp"
+                android:textStyle="bold"
+                android:visibility="gone" />
+
             <TextView
                 android:id="@+id/totalCostNum"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="O"
-                android:textSize="70dp"
+                android:text="$0.00"
+                android:textColor="@color/black"
+                android:textSize="36sp"
                 android:textStyle="bold"
-                android:textColor="@color/white"
-                android:visibility="gone"/>
+                android:visibility="gone" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/submitOrder"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="24dp"
+            android:backgroundTint="@color/black"
+            android:paddingHorizontal="36dp"
+            android:paddingVertical="12dp"
+            android:text="Submit order"
+            android:textColor="@color/white"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
     </LinearLayout>
-
-
-</LinearLayout>
+</ScrollView>
